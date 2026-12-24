@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:21,2M Maroc
 http://185.9.2.18/chid_218/index.m3u8
-#EXTINF:0,MBC5
+#EXTINF:0,MBC 5
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
 #EXTINF:0,2M Monde +1 (1080p)
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
@@ -23,8 +23,8 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d4724
 #EXTINF:-1 tvg-id="MBCMasrDrama.sa@SD" tvg-logo="https://media0070.elcinema.com/tvguide/1399_1.png" group-title="Series",MBC Masr Drama (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
 
-#EXTINF:0,Afghanistan International (720p)
-https://hls.afintl.com/hls/stream.m3u8
+#EXTINF:0,Samira Tv
+https://games2.elahmad.store/tv25_www_elahmad._samira_tv/tracks-v1a1/mono.m3u8?token=44536c4921d2df61bd81adae4cae9d337cf77bd2-cb65af83e6f4c049e351d84dbec18117-1798156472-1798154672
 #EXTINF:0,Aflam (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 #EXTINF:0,Aghani Aghani TV (1080p)
